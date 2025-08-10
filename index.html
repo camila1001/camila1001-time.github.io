@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="pomodoro.css">
+    <script src="pomodoro.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <div class="timer">
+        <h1>Pomodoro Timer</h1>
+
+        <div class="button-container">
+            <button class="button" id="pomodoro-focus">Focus Time</button>
+            <button class="button" id="pomodoro-break">Break Time</button>
+            <button class="button" id="pomodoro-shorttime">Short Time</button>
+        </div>
+        <main>
+            <div class="pomodoro">
+                <div id="focuus" class="timer-display" data-duration="50.00">
+                    <h1 class="time">50:00</h1>
+                </div>
+
+                <div id="breakt" class="timer-display" data-duration="10.00">
+                    <h1 class="time">10:00</h1>
+                </div>
+
+                <div id="short" class="timer-display" data-duration="20.00">
+                    <h1 class="time">20:00</h1>
+                </div>
+
+            </div>
+        </main>
+
+        <div class="button-bottom">
+                <button id="start">START</button>
+                <button id="stop">STOP</button>
+                <button id="reset">RESET</button>
+        </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
